@@ -1,0 +1,20 @@
+{
+  "name": "rolodex",
+  "package": "rolodex-cli",
+  "version": "1.0.0",
+  "title": "مكتبة rolodex للغة APL",
+  "description": "مكتبة rolodex للغة APL. كلمات عربية للغة APL تلف حزمة rolodex.",
+  "entry": "rolodex_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rolodex-cli"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rolodex"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rolodex"
+}
